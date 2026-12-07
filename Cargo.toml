@@ -1,0 +1,19 @@
+[package]
+name = "laravel-rust-ccpa-vendors"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "CCPA/CPRA vendor register for Laravel for Rust: service providers, contractors and third parties, the contract terms each role requires, periodic reviews and offboarding"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-ccpa-vendors"
+keywords = ["laravel", "ccpa", "privacy", "compliance", "vendors"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
