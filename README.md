@@ -2,6 +2,10 @@
 
 # Laravel Rust CCPA Vendors
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-ccpa-vendors?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-ccpa-vendors/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-ccpa-vendors/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-ccpa-vendors/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-ccpa-vendors?style=flat-square)](LICENSE.md)
+
 A register of the service providers, contractors and third parties you disclose personal information to, for the California Consumer Privacy Act (CCPA/CPRA), for [Laravel for Rust](https://laravel.com/rust).
 
 Rust port of [jeffersongoncalves/laravel-ccpa-vendors](https://github.com/jeffersongoncalves/laravel-ccpa-vendors).
