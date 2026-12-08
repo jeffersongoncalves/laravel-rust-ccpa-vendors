@@ -28,7 +28,7 @@ Each vendor then tells you what it still owes.
 
 ```toml
 [dependencies]
-laravel-rust-ccpa-vendors = { git = "https://github.com/jeffersongoncalves/laravel-rust-ccpa-vendors" }
+laravel-rust-ccpa-vendors = "0.1"
 ```
 
 ```rust
