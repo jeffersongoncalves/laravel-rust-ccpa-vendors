@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-ccpa-vendors"
+name = "jeffersongoncalves-laravel-rust-ccpa-vendors"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "CCPA/CPRA vendor register for Laravel for Rust: service providers
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-ccpa-vendors"
 keywords = ["laravel", "ccpa", "privacy", "compliance", "vendors"]
+
+[lib]
+name = "laravel_rust_ccpa_vendors"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
